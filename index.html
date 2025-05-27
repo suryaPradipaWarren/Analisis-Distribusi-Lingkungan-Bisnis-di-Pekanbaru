@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Persebaran Lingkungan Bisnis F&B Di Pekanbaru</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; /* Menghapus margin default */
+            height: 100vh; /* Pastikan tinggi body sesuai viewport */
+            overflow: hidden; /* Hilangkan scroll */
+        }
+
+        /* Navbar styling */
+        #tm-nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            font-size: 18px;
+        }
+
+        #tm-nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        #tm-nav li {
+            margin: 0 15px;
+        }
+
+        #tm-nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        #tm-nav a:hover {
+            background-color: #444;
+        }
+
+        .tm-container {
+            padding: 10px 20px;
+        }
+
+        /* Styling untuk parallax */
+        .parallax-window {
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            height: 100vh; /* Tinggi elemen sama dengan viewport */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Styling untuk teks dan layout */
+        .text-center {
+            text-align: center;
+        }
+
+        .bg-black {
+            background-color: black;
+        }
+
+        .bg-opacity-70 {
+            opacity: 0.7;
+        }
+
+        .bg-white {
+            background-color: white;
+        }
+
+        .tm-text-brown {
+            color: #a0522d;
+        }
+
+        .font-light {
+            font-weight: 300;
+        }
+
+        .font-semibold {
+            font-weight: 600;
+        }
+
+        .inline-block {
+            display: inline-block;
+        }
+
+        .rounded-md {
+            border-radius: 0.375rem;
+        }
+
+        .py-2 {
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+        }
+
+        .px-12 {
+            padding-left: 3rem;
+            padding-right: 3rem;
+        }
+
+        .p-10 {
+            padding: 2.5rem;
+        }
+
+        .text-white {
+            color: white;
+        }
+
+        .leading-8 {
+            line-height: 2rem;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .w-full {
+            width: 98;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="tm-nav">
+      <div class="tm-container mx-auto">
+          <ul>
+              <li><a href="/views/intro.php">Intro</a></li>
+              <li><a href="/views/persentase.php">Analisis Distribusi</a></li>
+              <li><a href="/views/contact.php">Contact</a></li>
+              <li><a href="/maps.php">Maps</a></li>
+          </ul>
+      </div>
+    </nav>
+
+    <!-- Parallax Section -->
+    <div id="contact" class="parallax-window relative" 
+         style="background-image: url('../Icon/antique-cafe-bg-01.jpg');">
+        <div class="text-center mb-16">
+            <h2 class="bg-white tm-text-brown py-2 px-12 text-4xl font-semibold inline-block rounded-md">
+                Peta Persebaran Lingkungan Bisnis F&B Di Pekanbaru
+            </h2>
+            <div class="bg-black bg-opacity-70 w-full p-10 text-center">
+                <p class="text-white font-light leading-8 mx-auto"
+                   style="font-size: clamp(1rem, 2vw, 1.5rem); max-width: 100%; margin: 0;">
+                    Website ini dirancang untuk menjelajahi persebaran lingkungan bisnis food and beverage (F&B) di 
+                    Kota Pekanbaru. Tujuan utama kami adalah memetakan lokasi usaha F&B, mengidentifikasi peluang kesempatan kerja, 
+                    serta membantu menentukan lokasi dengan potensi tinggi. Melalui data ini, kami berharap dapat mendukung 
+                    peningkatan pemerataan lapangan kerja di wilayah Pekanbaru.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

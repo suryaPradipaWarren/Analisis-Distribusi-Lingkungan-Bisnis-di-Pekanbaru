@@ -1,0 +1,1325 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.65438747679330456,
+          101.4349563534582
+        ]
+      },
+      "properties" : {
+        "ID" : 1,
+        "Nama_Bisnis" : "Karsa (Coffee Shop)",
+        "Alamat" : "Jl. Yos Sudarso No.80, Limbungan Baru, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28266",
+        "X" : 0.65438747679330456,
+        "Y" : 101.4349563534582,
+        "jlh_karyawan" : 5,
+        "jam_buka" : 9,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733712877/WhatsApp_Image_2024-11-11_at_20.06.33_ab7f1f4c_zle78p.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.56693360719749331,
+          101.4305254398127
+        ]
+      },
+      "properties" : {
+        "ID" : 2,
+        "Nama_Bisnis" : "Decaf (Coffee Shop)",
+        "Alamat" : "Jl. Yos Sudarso No.100a, Umban Sari, Kec. Rumbai, Kota Pekanbaru, Riau 28266",
+        "X" : 0.56693360719749331,
+        "Y" : 101.4305254398127,
+        "jlh_karyawan" : 5,
+        "jam_buka" : 10,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733712878/WhatsApp_Image_2024-11-11_at_20.06.33_ab173706_sqshpw.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.45286629639462539,
+          101.4495700423648
+        ]
+      },
+      "properties" : {
+        "ID" : 3,
+        "Nama_Bisnis" : "Bonde (Coffe Shop)",
+        "Alamat" : "Jl. Pinang Merah, Perhentian Marpoyan, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28288",
+        "X" : 0.45286629639462539,
+        "Y" : 101.4495700423648,
+        "jlh_karyawan" : 5,
+        "jam_buka" : 10,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709859/bonde_qqub7p.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.57129975510470976,
+          101.448157584656
+        ]
+      },
+      "properties" : {
+        "ID" : 4,
+        "Nama_Bisnis" : "Nun Coffee (Coffee Shop)",
+        "Alamat" : "Jl. Pramuka No.4, Lembah Sari, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28262",
+        "X" : 0.57129975510470976,
+        "Y" : 101.448157584656,
+        "jlh_karyawan" : 5,
+        "jam_buka" : 10,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709856/nun_jgqrgb.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.56049479616874764,
+          101.4487758470238
+        ]
+      },
+      "properties" : {
+        "ID" : 6,
+        "Nama_Bisnis" : "Isyarat Coffee (Coffee Shop)",
+        "Alamat" : "Jl.Meranti Pandak, Rumbai Pesisir, Pekanbaru City, Riau 28266",
+        "X" : 0.56049479616874764,
+        "Y" : 101.4487758470238,
+        "jlh_karyawan" : 4,
+        "jam_buka" : 17,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733750366/WhatsApp_Image_2024-12-09_at_20.16.56_730e19be_jarnjm.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.56692675057553488,
+          101.43108259563439
+        ]
+      },
+      "properties" : {
+        "ID" : 7,
+        "Nama_Bisnis" : "Centro Cafe (Coffee Shop)",
+        "Alamat" : "Jl. Yos Sudarso, Limbungan Baru, Kec. Rumbai Pesisir, Kota Pekanbaru, Riau 28296",
+        "X" : 0.56692675057553488,
+        "Y" : 101.43108259563439,
+        "jlh_karyawan" : 2,
+        "jam_buka" : 14,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733750498/WhatsApp_Image_2024-12-09_at_20.20.47_e18117c8_vthki1.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51053533927448502,
+          101.43453965145611
+        ]
+      },
+      "properties" : {
+        "ID" : 8,
+        "Nama_Bisnis" : "Extract.co  (Coffe Shop)",
+        "Alamat" : "Jl. Punai, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28122",
+        "X" : 0.51053533927448502,
+        "Y" : 101.43453965145611,
+        "jlh_karyawan" : 6,
+        "jam_buka" : 10,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709882/extract_gcdijb.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51434412302895161,
+          101.4360839135295
+        ]
+      },
+      "properties" : {
+        "ID" : 9,
+        "Nama_Bisnis" : "Chinoss (Coffe Shop)",
+        "Alamat" : "Jl. Belibis No.9, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28121",
+        "X" : 0.51434412302895161,
+        "Y" : 101.4360839135295,
+        "jlh_karyawan" : 5,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709857/chinnos_hcxhbd.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50477982948387545,
+          101.41228723784729
+        ]
+      },
+      "properties" : {
+        "ID" : 10,
+        "Nama_Bisnis" : "Yelo (Coffe Shop)",
+        "Alamat" : "Jl. Bundo Kandung No.S9, Labuh Baru Bar., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28292",
+        "X" : 0.50477982948387545,
+        "Y" : 101.41228723784729,
+        "jlh_karyawan" : 6,
+        "jam_buka" : 10,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709862/yelo_vqkgbi.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.54124796174533452,
+          101.4520411526703
+        ]
+      },
+      "properties" : {
+        "ID" : 11,
+        "Nama_Bisnis" : "Kedai Kopi Kulo",
+        "Alamat" : "Jl. Sumatera No.17, Simpang Empat, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28116",
+        "X" : 0.54124796174533452,
+        "Y" : 101.4520411526703,
+        "jlh_karyawan" : 2,
+        "jam_buka" : 9,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709878/kulo_v7l1b4.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.5281046981258386,
+          101.46175868214139
+        ]
+      },
+      "properties" : {
+        "ID" : 12,
+        "Nama_Bisnis" : "Solter Coffe & Eatery",
+        "Alamat" : "Jl. Sisingamangaraja, Sekip, Kec. Lima Puluh, Kota Pekanbaru, Riau 28114",
+        "X" : 0.5281046981258386,
+        "Y" : 101.46175868214139,
+        "jlh_karyawan" : 10,
+        "jam_buka" : 10,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709879/solter_tnvh04.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51646243907952871,
+          101.4515093091274
+        ]
+      },
+      "properties" : {
+        "ID" : 13,
+        "Nama_Bisnis" : "Atlas coffe & bike",
+        "Alamat" : "Jl. Tarempa No.9, Simpang Empat, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28116",
+        "X" : 0.51646243907952871,
+        "Y" : 101.4515093091274,
+        "jlh_karyawan" : 9,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709859/atlas_wyjzhn.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.5373113100119552,
+          101.415233837963
+        ]
+      },
+      "properties" : {
+        "ID" : 14,
+        "Nama_Bisnis" : "Tuan muda coffe & podcast studio",
+        "Alamat" : "Jl. Sempurna No.33, Tampan, Kec. Payung Sekaki, Kota Pekanbaru, Riau 28291",
+        "X" : 0.5373113100119552,
+        "Y" : 101.415233837963,
+        "jlh_karyawan" : 5,
+        "jam_buka" : 12,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709858/tuanmuda_ern21u.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.52299536725137563,
+          101.45026138029181
+        ]
+      },
+      "properties" : {
+        "ID" : 15,
+        "Nama_Bisnis" : "Re caffe platinum",
+        "Alamat" : "Jl. Mustika No.4, Sumahilang, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28116",
+        "X" : 0.52299536725137563,
+        "Y" : 101.45026138029181,
+        "jlh_karyawan" : 13,
+        "jam_buka" : 7,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709879/RECAFFE_sfsl6y.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51533992550782359,
+          101.4359944686482
+        ]
+      },
+      "properties" : {
+        "ID" : 16,
+        "Nama_Bisnis" : "Galore coffe space",
+        "Alamat" : "Jl. Ababil No.46, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28122",
+        "X" : 0.51533992550782359,
+        "Y" : 101.4359944686482,
+        "jlh_karyawan" : 7,
+        "jam_buka" : 9,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709858/galore_krklnv.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51525223911950535,
+          101.4369120956344
+        ]
+      },
+      "properties" : {
+        "ID" : 17,
+        "Nama_Bisnis" : "Memory(Coffe Shop)",
+        "Alamat" : "Jl. Kaswari, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28122",
+        "X" : 0.51525223911950535,
+        "Y" : 101.4369120956344,
+        "jlh_karyawan" : 6,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733750366/WhatsApp_Image_2024-12-09_at_20.16.52_b8246b42_iayaji.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.44999456964620999,
+          101.45666352447
+        ]
+      },
+      "properties" : {
+        "ID" : 18,
+        "Nama_Bisnis" : "Tanama (Coffe Shop)",
+        "Alamat" : "Jl. Air Dingin, Simpang Tiga, Kec. Bukit Raya, Kota Pekanbaru, Riau 28288",
+        "X" : 0.44999456964620999,
+        "Y" : 101.45666352447,
+        "jlh_karyawan" : 9,
+        "jam_buka" : 9,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709877/tanama_gedkct.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.47213255314974639,
+          101.40424942702219
+        ]
+      },
+      "properties" : {
+        "ID" : 19,
+        "Nama_Bisnis" : "Sanama (Coffe Shop)",
+        "Alamat" : "Gg. Delima IX, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "X" : 0.47213255314974639,
+        "Y" : 101.40424942702219,
+        "jlh_karyawan" : 15,
+        "jam_buka" : 9,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709860/sanama_pistii.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.45113212592499952,
+          101.4524136712004
+        ]
+      },
+      "properties" : {
+        "ID" : 20,
+        "Nama_Bisnis" : "Malabar (Coffe Shop)",
+        "Alamat" : "Jl. Kaharuddin Nst, Perhentian Marpoyan, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28288",
+        "X" : 0.45113212592499952,
+        "Y" : 101.4524136712004,
+        "jlh_karyawan" : 11,
+        "jam_buka" : 10,
+        "jam_tutup" : 2,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709857/malabar_mdimef.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.5357682965507593,
+          101.4610996307683
+        ]
+      },
+      "properties" : {
+        "ID" : 21,
+        "Nama_Bisnis" : "Gaia (Coffe Shop)",
+        "Alamat" : "Jl. Sisingamangaraja No.174, Rintis, Kec. Lima Puluh, Kota Pekanbaru, Riau 28156",
+        "X" : 0.5357682965507593,
+        "Y" : 101.4610996307683,
+        "jlh_karyawan" : 7,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709857/gaia_ys70tq.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.52077701476660221,
+          101.42644671214001
+        ]
+      },
+      "properties" : {
+        "ID" : 22,
+        "Nama_Bisnis" : "Tetra (Coffe Shop)",
+        "Alamat" : "Jl. Serayu No.1G, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28122",
+        "X" : 0.52077701476660221,
+        "Y" : 101.42644671214001,
+        "jlh_karyawan" : 35,
+        "jam_buka" : 9,
+        "jam_tutup" : 1,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709863/tetra_ib5d3c.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50446109083084056,
+          101.4119564068105
+        ]
+      },
+      "properties" : {
+        "ID" : 23,
+        "Nama_Bisnis" : "Basani (Coffe Shop)",
+        "Alamat" : "Jl. Soekarno - Hatta No.28289, Sidomulyo Tim., Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28289",
+        "X" : 0.50446109083084056,
+        "Y" : 101.4119564068105,
+        "jlh_karyawan" : 14,
+        "jam_buka" : 8,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709858/basani_pdmr9p.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.48119325279252712,
+          101.40677145585811
+        ]
+      },
+      "properties" : {
+        "ID" : 24,
+        "Nama_Bisnis" : "Fling (Coffe Shop)",
+        "Alamat" : "Jl. Srikandi, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "X" : 0.48119325279252712,
+        "Y" : 101.40677145585811,
+        "jlh_karyawan" : 2,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709858/flings_t6cdte.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.47756379649137609,
+          101.3936260802917
+        ]
+      },
+      "properties" : {
+        "ID" : 25,
+        "Nama_Bisnis" : "Norma (Coffe Shop)",
+        "Alamat" : "Jl. Muchtar Lutfi No.69, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "X" : 0.47756379649137609,
+        "Y" : 101.3936260802917,
+        "jlh_karyawan" : 18,
+        "jam_buka" : 9,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709860/norma_h6kpnf.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51665163787602464,
+          101.4411311464461
+        ]
+      },
+      "properties" : {
+        "ID" : 26,
+        "Nama_Bisnis" : "Pilar (Coffe Shop) Durian",
+        "Alamat" : "Jl. Durian No.39, Jadirejo, Kec. Sukajadi, Kota Pekanbaru, Riau 28121",
+        "X" : 0.51665163787602464,
+        "Y" : 101.4411311464461,
+        "jlh_karyawan" : 30,
+        "jam_buka" : 8,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709861/pillar_durian_zzq2ys.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50483048588545976,
+          101.4402034446462
+        ]
+      },
+      "properties" : {
+        "ID" : 27,
+        "Nama_Bisnis" : "Pilar (Coffe Shop) Belimbing",
+        "Alamat" : "Jl. Belimbing No.53, Wonorejo, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28122",
+        "X" : 0.50483048588545976,
+        "Y" : 101.4402034446462,
+        "jlh_karyawan" : 9,
+        "jam_buka" : 8,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709861/pillar_belimbing_bjcnft.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.52460411042168775,
+          101.4269026802918
+        ]
+      },
+      "properties" : {
+        "ID" : 28,
+        "Nama_Bisnis" : "Freedom Coffe (Coffe Shop)",
+        "Alamat" : "Jl. Tamtama No.7, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28292",
+        "X" : 0.52460411042168775,
+        "Y" : 101.4269026802918,
+        "jlh_karyawan" : 23,
+        "jam_buka" : 9,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709865/freedom_l3d34v.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.46158472053750138,
+          101.4533663205856
+        ]
+      },
+      "properties" : {
+        "ID" : 29,
+        "Nama_Bisnis" : "Symphony Coffe (Coffe Shop)",
+        "Alamat" : "FF33+4P3, Simpang Tiga, Bukit Raya, Pekanbaru City, Riau 28288",
+        "X" : 0.46158472053750138,
+        "Y" : 101.4533663205856,
+        "jlh_karyawan" : 6,
+        "jam_buka" : 9,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709865/freedom_l3d34v.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50754562942104031,
+          101.44838356959779
+        ]
+      },
+      "properties" : {
+        "ID" : 30,
+        "Nama_Bisnis" : "Lakosa Coffe (Coffe Shop)",
+        "Alamat" : "GC4X+V9G, Wonorejo, Marpoyan Damai, Pekanbaru City, Riau 28121",
+        "X" : 0.50754562942104031,
+        "Y" : 101.44838356959779,
+        "jlh_karyawan" : 20,
+        "jam_buka" : 8,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709863/lakosa_cyk7xb.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.47592775423360478,
+          101.4116811667986
+        ]
+      },
+      "properties" : {
+        "ID" : 31,
+        "Nama_Bisnis" : "De Mondek (Coffe Shop)",
+        "Alamat" : "Jl. Cemara Gading, Delima, Kec. Tampan, Kota Pekanbaru, Riau",
+        "X" : 0.47592775423360478,
+        "Y" : 101.4116811667986,
+        "jlh_karyawan" : 3,
+        "jam_buka" : 8,
+        "jam_tutup" : 18,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709877/De_Mondek_opcmdl.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51496683779490737,
+          101.4602978846937
+        ]
+      },
+      "properties" : {
+        "ID" : 32,
+        "Nama_Bisnis" : "Monochrome (Coffe Shop)",
+        "Alamat" : "Jl. Cemara No.17c, Suka Maju, Kec. Sail, Kota Pekanbaru, Riau 28127",
+        "X" : 0.51496683779490737,
+        "Y" : 101.4602978846937,
+        "jlh_karyawan" : 35,
+        "jam_buka" : 7,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709877/Monochrome_rlrec2.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.47872549797532937,
+          101.4428243821413
+        ]
+      },
+      "properties" : {
+        "ID" : 33,
+        "Nama_Bisnis" : "Aksen (Coffe Shop)",
+        "Alamat" : "Jl. Baru Jl. Arifin Ahmad, Sidomulyo Tim., Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28125",
+        "X" : 0.47872549797532937,
+        "Y" : 101.4428243821413,
+        "jlh_karyawan" : 23,
+        "jam_buka" : 8,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709877/Aksen_ncm1kx.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.52040293240753521,
+          101.4658572746043
+        ]
+      },
+      "properties" : {
+        "ID" : 34,
+        "Nama_Bisnis" : "LangitBiru (Coffe Shop)",
+        "Alamat" : "Jl. Hangtuah IV, Suka Maju, Kec. Sail, Kota Pekanbaru, Riau 28115",
+        "X" : 0.52040293240753521,
+        "Y" : 101.4658572746043,
+        "jlh_karyawan" : 14,
+        "jam_buka" : 8,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709876/LangitBiru_hszpo9.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50677296650090409,
+          101.4339711577076
+        ]
+      },
+      "properties" : {
+        "ID" : 35,
+        "Nama_Bisnis" : "Flowth Eatery (Coffe Shop)",
+        "Alamat" : "Jl. Nangka Gg. Hop, Kp. Melayu, Kec. Sukajadi, Kota Pekanbaru, Riau 28122",
+        "X" : 0.50677296650090409,
+        "Y" : 101.4339711577076,
+        "jlh_karyawan" : 11,
+        "jam_buka" : 8,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709877/Flowth_Eatery_p0rrio.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.53402525196998385,
+          101.4638476956344
+        ]
+      },
+      "properties" : {
+        "ID" : 36,
+        "Nama_Bisnis" : "Sejawat (Coffe Shop)",
+        "Alamat" : "Jl. Kuantan VII No.48, Tj. Rhu, Kec. Lima Puluh, Kota Pekanbaru, Riau 28151",
+        "X" : 0.53402525196998385,
+        "Y" : 101.4638476956344,
+        "jlh_karyawan" : 9,
+        "jam_buka" : 8,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709879/Sejawat_w6rp8i.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51846427754727586,
+          101.4572050661545
+        ]
+      },
+      "properties" : {
+        "ID" : 37,
+        "Nama_Bisnis" : "Labiru (Coffe Shop)",
+        "Alamat" : "Jl. Thamrin, Suka Maju, Kec. Sail, Kota Pekanbaru, Riau 28127",
+        "X" : 0.51846427754727586,
+        "Y" : 101.4572050661545,
+        "jlh_karyawan" : 16,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709876/Labiru_bzultf.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.48899985286541342,
+          101.4602952956344
+        ]
+      },
+      "properties" : {
+        "ID" : 38,
+        "Nama_Bisnis" : "Koojai (Coffe Shop)",
+        "Alamat" : "Jl. Taman Sari, Tengkerang Sel., Kec. Bukit Raya, Kota Pekanbaru, Riau 28125",
+        "X" : 0.48899985286541342,
+        "Y" : 101.4602952956344,
+        "jlh_karyawan" : 13,
+        "jam_buka" : 8,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709875/Koojai_koyl4m.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.46427698375328169,
+          101.4532279821413
+        ]
+      },
+      "properties" : {
+        "ID" : 39,
+        "Nama_Bisnis" : "Sekarsa (Coffe Shop)",
+        "Alamat" : "Jl. Perhubungan No.26, Perhentian Marpoyan, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28288",
+        "X" : 0.46427698375328169,
+        "Y" : 101.4532279821413,
+        "jlh_karyawan" : 12,
+        "jam_buka" : 8,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709876/Sekarsa_wfqiq2.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.49637601129784209,
+          101.43622019563441
+        ]
+      },
+      "properties" : {
+        "ID" : 40,
+        "Nama_Bisnis" : "sala del sol (Coffe Shop)",
+        "Alamat" : "Jl. Sepat No.17, Tengkerang Bar., Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28124",
+        "X" : 0.49637601129784209,
+        "Y" : 101.43622019563441,
+        "jlh_karyawan" : 14,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709871/Sala_Del_Sol_vl4arz.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          3.6468496538364841,
+          100.26647033833321
+        ]
+      },
+      "properties" : {
+        "ID" : 41,
+        "Nama_Bisnis" : "kaloka (Coffe Shop)",
+        "Alamat" : "Jl. Mekar Sari, Tengkerang Sel., Kec. Bukit Raya, Kota Pekanbaru, Riau 28288",
+        "X" : 3.6468496538364841,
+        "Y" : 100.26647033833321,
+        "jlh_karyawan" : 24,
+        "jam_buka" : 10,
+        "jam_tutup" : 24,
+        "frekuensi_kunjungan" : "Weekend & Event",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709872/Kaloka_izv8hx.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51173516558280308,
+          101.4498270801878
+        ]
+      },
+      "properties" : {
+        "ID" : 42,
+        "Nama_Bisnis" : "PagiSore",
+        "Alamat" : "Jalan Jenderal Sudirman No.432 Simpang Empat, Wonorejo, Marpoyan Damai, Pekanbaru City, Riau 28121",
+        "X" : 0.51173516558280308,
+        "Y" : 101.4498270801878,
+        "jlh_karyawan" : 28,
+        "jam_buka" : 9,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709869/PagiSore_rfxcia.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.46891254766284729,
+          101.4125894893991
+        ]
+      },
+      "properties" : {
+        "ID" : 43,
+        "Nama_Bisnis" : "RM Baresolok",
+        "Alamat" : "Jl. HR. Soebrantas No.78, RT.1/RW.15, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28289",
+        "X" : 0.46891254766284729,
+        "Y" : 101.4125894893991,
+        "jlh_karyawan" : 23,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709872/Baresolok_gx0t1r.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50218625137136019,
+          101.4559216576218
+        ]
+      },
+      "properties" : {
+        "ID" : 44,
+        "Nama_Bisnis" : "Sederhana",
+        "Alamat" : "Jl. Jend. Sudirman No.134, Tengkerang Tengah, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28282",
+        "X" : 0.50218625137136019,
+        "Y" : 101.4559216576218,
+        "jlh_karyawan" : 17,
+        "jam_buka" : 9,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709868/RM_Sederhana_w3jufb.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.49108633989889589,
+          101.4537636802917
+        ]
+      },
+      "properties" : {
+        "ID" : 45,
+        "Nama_Bisnis" : "RM. Pondok Gurih",
+        "Alamat" : "Jl. Jend. Sudirman No.202, Tengkerang Tengah, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28126",
+        "X" : 0.49108633989889589,
+        "Y" : 101.4537636802917,
+        "jlh_karyawan" : 15,
+        "jam_buka" : 10,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709869/Pondok_Gurih_jtsq9e.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.5155149240715664,
+          101.4583446229733
+        ]
+      },
+      "properties" : {
+        "ID" : 46,
+        "Nama_Bisnis" : "RM. Beringin Edi",
+        "Alamat" : "Jl. Letjend.S.Parman No.99, Suka Maju, Kec. Sail, Kota Pekanbaru, Riau 28127",
+        "X" : 0.5155149240715664,
+        "Y" : 101.4583446229733,
+        "jlh_karyawan" : 38,
+        "jam_buka" : 30,
+        "jam_tutup" : 21,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709870/Beringin_Edi_wrflpx.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.53646731747474108,
+          101.43051352577589
+        ]
+      },
+      "properties" : {
+        "ID" : 47,
+        "Nama_Bisnis" : "RM. Kota Buana",
+        "Alamat" : "Jl. Riau No.151B, Padang Terubuk, Kec. Senapelan, Kota Pekanbaru, Riau 28155",
+        "X" : 0.53646731747474108,
+        "Y" : 101.43051352577589,
+        "jlh_karyawan" : 21,
+        "jam_buka" : 7,
+        "jam_tutup" : 21,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709868/RM_Kota_Buana_rkwkdf.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.4907235558807741,
+          101.4622508754485
+        ]
+      },
+      "properties" : {
+        "ID" : 48,
+        "Nama_Bisnis" : "Koki Sunda",
+        "Alamat" : "Jl. Jend. Sudirman, Tengkerang Tengah, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28125",
+        "X" : 0.4907235558807741,
+        "Y" : 101.4622508754485,
+        "jlh_karyawan" : 28,
+        "jam_buka" : 11,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709875/Koki_Sunda_h9yq7h.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.47057820284176199,
+          101.4150685357816
+        ]
+      },
+      "properties" : {
+        "ID" : 49,
+        "Nama_Bisnis" : "Pak Nurdin",
+        "Alamat" : "Jl. HR. Soebrantas, RT.02/RW.03, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28289",
+        "X" : 0.47057820284176199,
+        "Y" : 101.4150685357816,
+        "jlh_karyawan" : 26,
+        "jam_buka" : 7,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709865/Pak_Nurdin_cfbb7y.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.52904643728788459,
+          101.4476834712008
+        ]
+      },
+      "properties" : {
+        "ID" : 50,
+        "Nama_Bisnis" : "Sate Bundo Kanduang",
+        "Alamat" : "Jl. Jend. Sudirman, Sukaramai, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28155",
+        "X" : 0.52904643728788459,
+        "Y" : 101.4476834712008,
+        "jlh_karyawan" : 19,
+        "jam_buka" : 8,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709867/Sate_Bundo_Kanduang_q23yi7.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50027218174328225,
+          101.456408896269
+        ]
+      },
+      "properties" : {
+        "ID" : 51,
+        "Nama_Bisnis" : "RM Dendeng Batokok",
+        "Alamat" : "Jl. Jati No.6, Tengkerang Utara, Kec. Bukit Raya, Kota Pekanbaru, Riau 28128",
+        "X" : 0.50027218174328225,
+        "Y" : 101.456408896269,
+        "jlh_karyawan" : 20,
+        "jam_buka" : 10,
+        "jam_tutup" : 21,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709866/Dendeng_Batokok_vydgo9.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.49041443902275461,
+          101.4020467533056
+        ]
+      },
+      "properties" : {
+        "ID" : 52,
+        "Nama_Bisnis" : "RM Raso Situjuah ",
+        "Alamat" : "Jl. Sekuntum Raya, Delima, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "X" : 0.49041443902275461,
+        "Y" : 101.4020467533056,
+        "jlh_karyawan" : 14,
+        "jam_buka" : 10,
+        "jam_tutup" : 18,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709864/RM_Raso_Situjuah_vfofj0.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50113872079174471,
+          101.39362304986101
+        ]
+      },
+      "properties" : {
+        "ID" : 53,
+        "Nama_Bisnis" : "RM Pak Abbas",
+        "Alamat" : "JL. SM. Amin, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "X" : 0.50113872079174471,
+        "Y" : 101.39362304986101,
+        "jlh_karyawan" : 32,
+        "jam_buka" : 9,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709864/RM_Pak_Abbas_xi9ksx.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.4531913046156596,
+          101.45283435071229
+        ]
+      },
+      "properties" : {
+        "ID" : 54,
+        "Nama_Bisnis" : "Bakso Mataram",
+        "Alamat" : "Jl. Kaharuddin Nst No.210, Simpang Tiga, Kec. Bukit Raya, Kota Pekanbaru, Riau 28125",
+        "X" : 0.4531913046156596,
+        "Y" : 101.45283435071229,
+        "jlh_karyawan" : 13,
+        "jam_buka" : 10,
+        "jam_tutup" : 23,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709873/Bakso_Mataram_wohlg8.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.52640170085076876,
+          101.4270810015614
+        ]
+      },
+      "properties" : {
+        "ID" : 55,
+        "Nama_Bisnis" : "Ayam Bakar Sabar Menanti",
+        "Alamat" : "Jl. Durian No.43b, Labuh Baru Tim., Kec. Payung Sekaki, Kota Pekanbaru, Riau 28156",
+        "X" : 0.52640170085076876,
+        "Y" : 101.4270810015614,
+        "jlh_karyawan" : 27,
+        "jam_buka" : 11,
+        "jam_tutup" : 1,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709866/Ayam_bakar_sabar_menanti_gitypz.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.52564070908196148,
+          101.4489930514561
+        ]
+      },
+      "properties" : {
+        "ID" : 56,
+        "Nama_Bisnis" : "RM Taragung",
+        "Alamat" : "Jl. Hangtuah No.37, Sumahilang, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28156",
+        "X" : 0.52564070908196148,
+        "Y" : 101.4489930514561,
+        "jlh_karyawan" : 11,
+        "jam_buka" : 5,
+        "jam_tutup" : 17,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709866/RM_taragung_oklx1l.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.53154600217315717,
+          101.4796993652044
+        ]
+      },
+      "properties" : {
+        "ID" : 57,
+        "Nama_Bisnis" : "RM Sari Minang",
+        "Alamat" : "Jl. Sail No.35, Rejosari, Kec. Tenayan Raya, Kota Pekanbaru, Riau 28112",
+        "X" : 0.53154600217315717,
+        "Y" : 101.4796993652044,
+        "jlh_karyawan" : 15,
+        "jam_buka" : 8,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709866/RM_taragung_oklx1l.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51136677625606142,
+          101.4318601240866
+        ]
+      },
+      "properties" : {
+        "ID" : 58,
+        "Nama_Bisnis" : "RM Sederhana Loket",
+        "Alamat" : "Jl. Tuanku Tambusai No.123-125, Wonorejo, Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28125",
+        "X" : 0.51136677625606142,
+        "Y" : 101.4318601240866,
+        "jlh_karyawan" : 16,
+        "jam_buka" : 5,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709864/rumah_makan_sederhana_loket_tkwng9.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.51553942704448963,
+          101.45193242420029
+        ]
+      },
+      "properties" : {
+        "ID" : 59,
+        "Nama_Bisnis" : "Dapur Dipo",
+        "Alamat" : "Jl. Diponegoro No.46, Simpang Empat, Kec. Pekanbaru Kota, Kota Pekanbaru, Riau 28127",
+        "X" : 0.51553942704448963,
+        "Y" : 101.45193242420029,
+        "jlh_karyawan" : 9,
+        "jam_buka" : 10,
+        "jam_tutup" : 22,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709863/dapur_dipo_kociru.jpg"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.48240390415624668,
+          101.39689135700721
+        ]
+      },
+      "properties" : {
+        "ID" : 60,
+        "Nama_Bisnis" : "RM Bini Partamo ",
+        "Alamat" : "Jl. Rajawali Sakti Ujung No.212 B, Simpang Baru, Kec. Tampan, Kota Pekanbaru, Riau 28292",
+        "X" : 0.48240390415624668,
+        "Y" : 101.39689135700721,
+        "jlh_karyawan" : 10,
+        "jam_buka" : 9,
+        "jam_tutup" : 21,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709861/rm_bini_partamo_rztk8n.png"
+      }
+    },
+    {
+      "type" : "Feature",
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          0.50730027537924804,
+          101.4292731914159
+        ]
+      },
+      "properties" : {
+        "ID" : 61,
+        "Nama_Bisnis" : "Ikan Bakar Pamuncak ",
+        "Alamat" : "Jl. Tuanku Tambusai No.55, Tengkerang Bar., Kec. Marpoyan Damai, Kota Pekanbaru, Riau 28124",
+        "X" : 0.50730027537924804,
+        "Y" : 101.4292731914159,
+        "jlh_karyawan" : 28,
+        "jam_buka" : 11,
+        "jam_tutup" : 1,
+        "frekuensi_kunjungan" : "Allday",
+        "foto" : "https://res.cloudinary.com/dxho9wos0/image/upload/v1733709863/Ikan_Bakar_Pamuncak_tsgkf7.png"
+      }
+    }
+  ]
+}

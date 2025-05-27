@@ -1,0 +1,222 @@
+@import "node_modules/ol/ol.css";
+
+html, body {
+  margin: 0;
+  height: 100%;
+}
+#map {
+  position: absolute;
+  top: 20pt;
+  margin-left: 200pt;
+  bottom: 0;
+  width: 100%;
+}
+.overlay-container {
+    position: absolute; 
+    top: 50px; 
+    left: 5px; 
+  	width: 260px; /* Lebar overlay */
+    background: rgba(150, 150, 150, 0.7); 
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 2000; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 8px; 
+    color: white;
+  }
+
+.ol-popup {
+	position: absolute;
+	background-color: white;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+	padding: 15px;
+	border-radius: 10px;
+	border: 1px solid #cccccc;
+	bottom: 12px;
+	left: -50px;
+	min-width: 280px;
+}
+.ol-popup:after,
+.ol-popup:before {
+	top: 100%;
+	border: solid transparent;
+	content: " ";
+	height: 0;
+	width: 0;
+	position: absolute;
+	pointer-events: none;
+}
+.ol-popup:after {
+	border-top-color: white;
+	border-width: 10px;
+	left: 48px;
+	margin-left: -10px;
+}
+.ol-popup:before {
+	border-top-color: #cccccc;
+	border-width: 11px;
+	left: 48px;
+	margin-left: -11px;
+}
+.ol-popup-closer {
+	text-decoration: none;
+	position: absolute;
+	top: 2px;
+	right: 8px;
+}
+.ol-popup-closer:after {
+	content: "✖";
+}
+
+/* Mengubah ukuran checkbox */
+.custom-checkbox {
+	width: 20px; /* Lebar checkbox */
+	height: 20px; /* Tinggi checkbox */
+	cursor: pointer; /* Menampilkan kursor pointer saat diarahkan */
+  }
+  
+  /* Mengatur tampilan label */
+  label {
+	display: flex; /* Mengatur label menjadi fleksibel */
+	align-items: center; /* Menyelaraskan item di tengah secara vertikal */
+	gap: 10px; /* Memberikan jarak antara checkbox dan teks label */
+	font-size: 16px; /* Ukuran font teks label */
+  }
+  #tm-nav {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	background-color: rgba(0, 0, 0, 0.8); /* Navbar dengan latar belakang semi-transparan */
+	z-index: 1000;
+	font-size: 18px;
+}
+
+#tm-nav .container {
+	max-width: 1200px; /* Batas lebar navbar */
+	margin: 0 auto; /* Pusatkan navbar */
+	padding: 0 20px; /* Tambahkan jarak ke tepi */
+}
+
+#tm-nav ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+
+#tm-nav li {
+	margin: 0 15px;
+}
+
+#tm-nav a {
+	color: #fff;
+	text-decoration: none;
+	padding: 10px 15px;
+	border-radius: 5px;
+	transition: background-color 0.3s ease;
+}
+
+#tm-nav a:hover {
+	background-color: #444;
+}
+
+/* Tabel styling */
+.table-container {
+	margin: 80px auto; /* Jarak dari navbar */
+	max-width: 1200px; /* Batas lebar tabel */
+	padding: 20px;
+	overflow-x: auto; /* Agar tabel tidak terpotong di layar kecil */
+}
+
+.table-auto {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.table-auto th, .table-auto td {
+	border: 2px solid #4a5568;
+	padding: 0.75rem;
+	text-align: center;
+}
+
+.table-auto th {
+	background-color: #edf2f7;
+	font-weight: bold;
+}
+
+.table-auto tr:hover {
+	background-color: #f7fafc;
+}
+
+.table-auto img {
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	border-radius: 0.375rem;
+}
+
+h1 {
+	margin-top: 80px;
+	text-align: center;
+	font-size: 2rem;
+}
+  
+.custom-checkbox {
+	width: 20px;
+	height: 20px;
+	cursor: pointer;
+  }
+  
+  label {
+	display: flex;
+	align-items: center;
+	gap: 10px; /* Memberi jarak antara checkbox dan teks */
+	font-size: 16px;
+  }
+
+  /* Navbar styling */
+  #tm-nav {
+	position: fixed;
+	top: 0;
+	width: 100%;
+	background-color: rgba(0, 0, 0, 0.8); /* Navbar dengan latar belakang semi-transparan */
+	z-index: 1000; /* Memastikan navbar di atas elemen lain */
+	font-size: 18px; /* Membesarkan ukuran font navbar */
+  }
+
+  #tm-nav ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+  }
+
+  #tm-nav li {
+	margin: 0 15px;
+  }
+
+  #tm-nav a {
+	color: #fff; /* Warna teks putih */
+	text-decoration: none;
+	padding: 10px 15px;
+	border-radius: 5px;
+	transition: background-color 0.3s ease;
+  }
+
+  #tm-nav a:hover {
+	background-color: #444; /* Warna saat hover */
+  }
+
+  .tm-container {
+	padding: 10px 20px;
+  }
+
+  #map {
+	margin-top: 20px; /* Menyesuaikan posisi map di bawah navbar */
+  }
+
